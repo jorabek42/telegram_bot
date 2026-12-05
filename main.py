@@ -30,11 +30,14 @@ from handlers.users.tugma import rt as tugmaa
 from handlers.users.tugmalar import rt as tugmalar
 from handlers.users.turbek import rt as turbek
 from handlers.users.avtosalon import router as avtosalon
-
+from handlers.users.inline_ import rt as inline_
+from handlers.users.inline_kod import rt as inline_kod
+from handlers.users.rasmm import rt as rasmm
+from handlers.users.textt import rt as textt
 dp = Dispatcher()
 async def main():
     bot = Bot(BOT_TOKEN)
-    # dp.include_router(start)
+    dp.include_router(start)
     # dp.include_router(help)
     # dp.include_router(rasm)
     # dp.include_router(me)
@@ -57,10 +60,11 @@ async def main():
     # dp.include_router(tugmaa)
     # dp.include_router(tugmalar)
     # dp.include_router(turbek)
-    dp.include_router(avtosalon)
-
-
-
+    # dp.include_router(avtosalon)
+    # dp.include_router(inline_)
+    # dp.include_router(inline_kod)
+    dp.include_router(rasmm)
+    dp.include_router(textt)
 
 
     #
