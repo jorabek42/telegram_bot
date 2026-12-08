@@ -34,6 +34,13 @@ from handlers.users.inline_ import rt as inline_
 from handlers.users.inline_kod import rt as inline_kod
 from handlers.users.rasmm import rt as rasmm
 from handlers.users.textt import rt as textt
+from handlers.users.clik import rt as clik
+
+
+
+
+
+
 dp = Dispatcher()
 async def main():
     bot = Bot(BOT_TOKEN)
@@ -62,9 +69,10 @@ async def main():
     # dp.include_router(turbek)
     # dp.include_router(avtosalon)
     # dp.include_router(inline_)
-    # dp.include_router(inline_kod)
-    dp.include_router(rasmm)
-    dp.include_router(textt)
+    # # dp.include_router(inline_kod)
+    # dp.include_router(rasmm)
+    # dp.include_router(textt)
+    dp.include_router(clik)
 
 
     #
