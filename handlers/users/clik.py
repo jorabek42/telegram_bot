@@ -30,7 +30,7 @@ async def buy_hand(msg: types.Message):
                 text=f"{product['title']} — {price_uzs:,} UZS",
                 callback_data=f"buy:{product_id}",
             )
-    kb.adjust(1)  # Har bir tugma alohida qatorda chiqadi
+    kb.adjust(1)
 
     await msg.answer(
         "Qaysi mahsulotni xarid qilmoqchisiz? Tanlang:",
